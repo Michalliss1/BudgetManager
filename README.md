@@ -8,7 +8,15 @@
 
 
 
-<img width="1023" height="2268" alt="image" src="https://github.com/user-attachments/assets/20148933-d90b-4c97-8cd2-e57a73516713" />
+## Features
+
+- Expense tracking
+- Fuel expense tracking
+- Expense history
+- Daily and monthly statistics
+- Undo recent entries
+- JSON data storage
+- Android APK builds
 
 
 
