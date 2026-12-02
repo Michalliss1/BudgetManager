@@ -7,7 +7,8 @@
 
 
 
-<img width="1023" height="2268" alt="image" src="https://github.com/user-attachments/assets/ee86176e-3f96-4303-87c9-94a93a3aeac1" />
+<img width="1023" height="2268" alt="image" src="https://github.com/user-attachments/assets/9da3d2a9-9d9b-4d28-b517-087041e94b6f" />
+
 
 
 ## Screenshots
