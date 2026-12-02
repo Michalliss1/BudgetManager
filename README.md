@@ -7,17 +7,29 @@
 
 
 
-
 ## Features
 
 - Expense tracking
 - Fuel expense tracking
 - Expense history
-- Daily and monthly statistics
+- Daily statistics
+- Monthly statistics
 - Undo recent entries
 - JSON data storage
 - Android APK builds
 
+## Technologies
+
+- Python
+- Kivy
+- JSON
+- GitHub Actions
+- Buildozer
+- Android
+
+## Author
+
+Developed by Michał Lissowski.
 
 
 
